@@ -25,11 +25,11 @@ LIMITATION = ("The number of archived records shows what is represented in this 
               "It does not mean a style was more (or less) popular in society.")
 # Add the remaining team members and their tasks here.
 TEAM = [
-    ("Project lead", "Overall planning, data-analysis and data review"),
-    ("Sidra", "Streamlit interface, CSS design and integration with the existing pipeline"),
+    ("Duaa Yaqoob", "Overall planning, data-analysis and data review"),
+    ("Sidra Omar", "Streamlit interface, CSS design and integration with the existing pipeline"),
 ]
 
-st.set_page_config(page_title="Fashion Evolution Analyzer", page_icon="👗", layout="wide")
+st.set_page_config(page_title="Fashion Evolution Analyzer", page_icon="", layout="wide")
 inject_css()
 
 

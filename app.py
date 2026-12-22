@@ -5,13 +5,13 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from src.analysis import (
+from analysis import (
     compare_keyword_categories, decade_counts, decade_label, filter_by_keyword_categories, filter_by_values, filter_years,
     has_image_mask, image_url, keyword_category_counts, period_summary, record_details, search_records, subject_counts,
     summarize, valid_years, year_bounds, year_counts, _subject_lists,
 )
-from src.data_pipeline import SOURCE_URL, build_cleaning_report, clean_data, load_or_download_data
-from src.ui import (
+from data_pipeline import SOURCE_URL, build_cleaning_report, clean_data, load_or_download_data
+from ui import (
     GOLD, NAVY, esc, hero, inject_css, note, page_title, record_card, show_chart, show_image, show_table, style_fig,
 )
 
